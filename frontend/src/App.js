@@ -1,12 +1,12 @@
 // src/App.js
 import React, { useEffect, useState } from "react";
-import io from "socket.io-client";
 import CodeMirror from "@uiw/react-codemirror";
 import { javascript } from "@codemirror/lang-javascript";
 import { python } from "@codemirror/lang-python";
 import { java } from "@codemirror/lang-java";
 import { cpp } from "@codemirror/lang-cpp";
 import "./App.css";
+import { io } from "socket.io-client";
 
 const socket = io("http://localhost:5000");
 
